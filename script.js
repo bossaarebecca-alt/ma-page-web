@@ -7,15 +7,29 @@ const PUBLIC_KEY = 'etGAtBfBOoUh-fpTT'
 window.addEventListener('scroll', function() {
   const navbar = document.getElementById('navbar')
   if (window.scrollY > 50) {
-    navbar.style.background = 'rgba(10, 10, 15, 0.95)'
+    navbar.classList.add('scrolled')
   } else {
-    navbar.style.background = 'rgba(10, 10, 15, 0.85)'
+    navbar.classList.remove('scrolled')
   }
 })
 
-// ===== MODE SOMBRE =====
+// ===== THÈME CLAIR / SOMBRE =====
 function toggleTheme() {
-  document.body.classList.toggle('dark')
+  document.body.classList.toggle('clair')
+}
+
+// ===== ÉTOILES QUI SCINTILLENT (arrière-plan) =====
+const fond = document.getElementById('fond')
+if (fond) {
+  for (let i = 0; i < 60; i++) {
+    const etoile = document.createElement('div')
+    etoile.className = 'etoile'
+    etoile.style.top = Math.random() * 100 + '%'
+    etoile.style.left = Math.random() * 100 + '%'
+    etoile.style.animationDelay = Math.random() * 3 + 's'
+    etoile.style.animationDuration = (2 + Math.random() * 3) + 's'
+    fond.appendChild(etoile)
+  }
 }
 
 // ===== CITATIONS =====
