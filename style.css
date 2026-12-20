@@ -658,3 +658,15 @@ footer p { color: var(--text2); font-size: 0.9rem; margin-bottom: 1.5rem; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; }
 }
+
+/* ===== IMAGE RÉELLE DANS LES CARTES PROJETS ===== */
+.projet-preview { overflow: hidden; }
+.projet-preview img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+  display: block;
+  transition: transform .5s;
+}
+.projet-card:hover .projet-preview img { transform: scale(1.06); }
