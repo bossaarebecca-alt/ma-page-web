@@ -10,22 +10,23 @@
   --indigo: #6366f1;
   --cyan: #22d3ee;
   --gradient: linear-gradient(135deg, #3b82f6, #6366f1);
-  --bg: #060b18;
-  --bg2: #0a1124;
-  --card: rgba(255, 255, 255, 0.05);
-  --card2: rgba(255, 255, 255, 0.08);
+  --bg: #13255e;
+  --bg2: #0f1d4a;
+  --card: rgba(255, 255, 255, 0.09);
+  --card2: rgba(255, 255, 255, 0.13);
   --titre: #ffffff;
-  --text: #e6ebf7;
-  --text2: #9aa8c7;
-  --border: rgba(120, 150, 255, 0.2);
-  --nav-bg: rgba(6, 11, 24, 0.75);
-  --nav-bg-scroll: rgba(6, 11, 24, 0.95);
-  --ombre: 0 12px 40px rgba(0, 0, 0, 0.4);
+  --text: #e9eefb;
+  --text2: #b6c2e0;
+  --border: rgba(165, 190, 255, 0.3);
+  --nav-bg: rgba(15, 29, 74, 0.78);
+  --nav-bg-scroll: rgba(15, 29, 74, 0.96);
+  --ombre: 0 12px 40px rgba(5, 12, 45, 0.45);
   --lueur-opacite: 0.55;
 }
 
 /* Thème clair (bouton ⚙️) */
 body.clair {
+  background: linear-gradient(160deg, #e8efff 0%, #f6f3ff 50%, #def7f3 100%) fixed;
   --bg: #f3f6fc;
   --bg2: #e9eef9;
   --card: rgba(255, 255, 255, 0.85);
@@ -44,7 +45,7 @@ html { scroll-behavior: smooth; }
 
 body {
   font-family: 'Segoe UI', Arial, sans-serif;
-  background: var(--bg);
+  background: linear-gradient(160deg, #1d3d91 0%, #13255e 55%, #0e4a63 100%) fixed;
   color: var(--text);
   overflow-x: hidden;
   transition: background .4s, color .4s;
@@ -670,3 +671,15 @@ footer p { color: var(--text2); font-size: 0.9rem; margin-bottom: 1.5rem; }
   transition: transform .5s;
 }
 .projet-card:hover .projet-preview img { transform: scale(1.06); }
+
+
+/* =========================================================
+   PHOTO DE FOND (facultative) : fond-portfolio.jpg
+   Visible avec un voile bleu marine / turquoise ; sans photo, dégradé bleu.
+   ========================================================= */
+.fond-photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity 1s ease; }
+body.avec-photo .fond-photo { opacity: 1; }
+.fond-voile { display: none; position: absolute; inset: 0; background: linear-gradient(135deg, rgba(20, 40, 120, 0.62), rgba(10, 80, 100, 0.5)); }
+body.avec-photo .fond-voile { display: block; }
+body.avec-photo .lueur { opacity: 0.16; mix-blend-mode: screen; animation: none; }
+body.clair .fond-photo, body.clair .fond-voile { display: none; }
