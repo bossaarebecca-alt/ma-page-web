@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>BOSSA'A Rebecca — Développeuse Web</title>
-  <link rel="stylesheet" href="style.css?v=3">
+  <link rel="stylesheet" href="style.css?v=6">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👩‍💻</text></svg>">
   <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
 </head>
@@ -120,120 +120,103 @@
     <div class="container">
       <div class="section-label">— PROJETS PERSONNELS</div>
       <h2 class="section-title">Mes <span class="gradient-text">Projets</span></h2>
-      <div class="projets-grid">
+      <div class="carrousel" id="carrousel">
+        <button class="car-btn car-prev" id="car-prev" aria-label="Projet précédent">&#8249;</button>
+        <div class="car-scene">
+          <div class="car-anneau" id="anneau">
 
-        <div class="projet-card">
-          <div class="projet-preview">
-            <img src="devispro.png" alt="Capture d'écran de DevisPro, calculateur de devis web" loading="lazy">
-          </div>
-          <div class="projet-badge-type">OUTIL WEB</div>
+        <article class="car-carte">
+          <div class="car-image" style="background: linear-gradient(135deg, #1d3d91, #0e4a63);">
+            <img src="devispro.png" alt="Capture d'écran de DevisPro, calculateur de devis web" loading="lazy" onerror="this.style.display='none'">
+            </div>
+          <span class="car-type">OUTIL WEB</span>
           <h3>DevisPro</h3>
-          <p>Configurateur de devis web interactif : le client choisit son type de projet, ses fonctionnalités et son délai, et voit le devis se construire en temps réel avant de l'envoyer par WhatsApp et email.</p>
-          <div class="projet-techs">
-            <span>JavaScript</span><span>EmailJS</span><span>CSS Animations</span>
+          <p class="car-court">Configurateur de devis web interactif, avec envoi par WhatsApp et email.</p>
+          <div class="car-techs"><span>JavaScript</span><span>EmailJS</span><span>CSS Animations</span></div>
+          <div class="car-btns">
+            <a href="https://devispro-rebecca.netlify.app" target="_blank" class="btn-voir">Voir</a>
+<a href="https://github.com/bossaarebecca-alt/devispro" target="_blank" class="btn-code">Code</a>
           </div>
-          <div class="projet-btns">
-            <a href="https://devispro-rebecca.netlify.app" target="_blank" class="btn-voir">👁 Voir</a>
-            <a href="https://github.com/bossaarebecca-alt/devispro" target="_blank" class="btn-code">🐙 Code</a>
-          </div>
-        </div>
+        </article>
 
-        <div class="projet-card">
-          <div class="projet-preview">
-          <img src="hotel-confort.png" alt="Capture d'écran de l'application Hotel Confort" loading="lazy">
-        </div>
-          <div class="projet-badge-type">FULL-STACK</div>
+        <article class="car-carte">
+          <div class="car-image" style="background: linear-gradient(135deg, #1d3d91, #0e4a63);">
+            <img src="hotel-confort.png" alt="Capture d'écran de l'application Hotel Confort" loading="lazy" onerror="this.style.display='none'">
+            </div>
+          <span class="car-type">FULL-STACK</span>
           <h3>Hotel Confort</h3>
-          <p>Application complète de réservation d'hôtel : espace client, back-office admin, upload de photos, emails de confirmation automatiques et génération de reçus PDF. Projet exécuté en local (PHP/MySQL) : code et documentation disponibles sur GitHub.</p>
-          <div class="projet-techs">
-            <span>PHP</span><span>MySQL</span><span>PHPMailer</span>
+          <p class="car-court">Réservation d'hôtel en PHP/MySQL : espace client, admin et reçus PDF.</p>
+          <div class="car-techs"><span>PHP</span><span>MySQL</span><span>PHPMailer</span></div>
+          <div class="car-btns">
+            <a href="https://github.com/bossaarebecca-alt/Hotel_reservation#readme" target="_blank" class="btn-voir">Documentation</a>
+<a href="https://github.com/bossaarebecca-alt/Hotel_reservation" target="_blank" class="btn-code">Code</a>
           </div>
-          <div class="projet-btns">
-            <a href="https://github.com/bossaarebecca-alt/Hotel_reservation#readme" target="_blank" class="btn-voir">📖 Documentation</a>
-            <a href="https://github.com/bossaarebecca-alt/Hotel_reservation" target="_blank" class="btn-code">🐙 Code</a>
-          </div>
-        </div>
+        </article>
 
-        <div class="projet-card">
-          <div class="projet-preview">
-            <img src="chadtransfer.png" alt="Capture d'écran de ChadTransfer, application de transfert d'argent" loading="lazy">
-          </div>
-          <div class="projet-badge-type">FINTECH</div>
+        <article class="car-carte">
+          <div class="car-image" style="background: linear-gradient(135deg, #1d3d91, #0e4a63);">
+            <img src="chadtransfer.png" alt="Capture d'écran de ChadTransfer, application de transfert d'argent" loading="lazy" onerror="this.style.display='none'">
+            </div>
+          <span class="car-type">FINTECH</span>
           <h3>ChadTransfer</h3>
-          <p>Application de transfert d'argent du Tchad vers l'Afrique et l'Europe. Inscription, connexion, envoi en 3 étapes et historique. Projet de démonstration (données simulées).</p>
-          <div class="projet-techs">
-            <span>React</span><span>Context API</span><span>React Router</span>
+          <p class="car-court">Transfert d'argent du Tchad vers l'Afrique et l'Europe (démo).</p>
+          <div class="car-techs"><span>React</span><span>Context API</span><span>React Router</span></div>
+          <div class="car-btns">
+            <a href="https://chadtransfer.netlify.app" target="_blank" class="btn-voir">Voir</a>
+<a href="https://github.com/bossaarebecca-alt/tchad-Transfer" target="_blank" class="btn-code">Code</a>
           </div>
-          <div class="projet-btns">
-            <a href="https://chadtransfer.netlify.app" target="_blank" class="btn-voir">👁 Voir</a>
-            <a href="https://github.com/bossaarebecca-alt/tchad-Transfer" target="_blank" class="btn-code">🐙 Code</a>
-          </div>
-        </div>
+        </article>
 
-        <div class="projet-card">
-          <div class="projet-preview" style="background: linear-gradient(135deg, #1a1a2e, #16213e);">
-            <div style="color:white; text-align:center; padding:2rem;">
-              <div style="font-size:3rem">📱</div>
-              <div style="font-size:1.2rem; font-weight:bold; margin-top:0.5rem">TechShop</div>
-              <div style="font-size:0.85rem; opacity:0.8">Boutique de téléphones</div>
+        <article class="car-carte">
+          <div class="car-image" style="background: linear-gradient(135deg, #1a1a2e, #16213e);">
+            <div class="car-repli">📱</div>
+            <img src="techshop.png" alt="Capture d'écran de TechShop, boutique de téléphones" loading="lazy" onerror="this.style.display='none'">
             </div>
-          <img src="techshop.png" alt="Capture d'écran de TechShop, boutique de téléphones" loading="lazy" style="position:absolute; inset:0;" onerror="this.style.display='none'">
-          </div>
-          <div class="projet-badge-type">E-COMMERCE</div>
+          <span class="car-type">E-COMMERCE</span>
           <h3>TechShop</h3>
-          <p>Boutique de démonstration de téléphones et accessoires : accueil, catalogue avec filtres, fiches produits cliquables, panier et commande simulée.</p>
-          <div class="projet-techs">
-            <span>React</span><span>React Router</span><span>Context API</span><span>Vite</span>
+          <p class="car-court">Boutique de téléphones : catalogue, fiches produits, panier et commande.</p>
+          <div class="car-techs"><span>React</span><span>React Router</span><span>Context API</span><span>Vite</span></div>
+          <div class="car-btns">
+            <a href="https://tech-boutique.netlify.app" target="_blank" class="btn-voir">Voir</a>
+<a href="https://github.com/bossaarebecca-alt/ma-boutique" target="_blank" class="btn-code">Code</a>
           </div>
-          <div class="projet-btns">
-            <a href="https://tech-boutique.netlify.app" target="_blank" class="btn-voir">👁 Voir</a>
-            <a href="https://github.com/bossaarebecca-alt/ma-boutique" target="_blank" class="btn-code">🐙 Code</a>
-          </div>
-        </div>
+        </article>
 
-        <div class="projet-card">
-          <div class="projet-preview" style="background: linear-gradient(135deg, #E91E8C, #6C3FC5);">
-            <div style="color:white; text-align:center; padding:2rem;">
-              <div style="font-size:3rem">📝</div>
-              <div style="font-size:1.2rem; font-weight:bold; margin-top:0.5rem">Blog React</div>
-              <div style="font-size:0.85rem; opacity:0.8">Blog de développement</div>
+        <article class="car-carte">
+          <div class="car-image" style="background: linear-gradient(135deg, #E91E8C, #6C3FC5);">
+            <div class="car-repli">📝</div>
+            <img src="blog.png" alt="Capture d'écran du blog de Rebecca" loading="lazy" onerror="this.style.display='none'">
             </div>
-            <img src="blog.png" alt="Capture d'écran du blog de Rebecca" loading="lazy" style="position:absolute; inset:0;" onerror="this.style.display='none'">
-          </div>
-          <div class="projet-badge-type">WEB APP</div>
+          <span class="car-type">WEB APP</span>
           <h3>Blog React</h3>
-          <p>Blog avec page d'accueil, recherche et filtres par catégorie, articles détaillés, likes, commentaires et partage.</p>
-          <div class="projet-techs">
-            <span>React</span><span>React Router</span><span>localStorage</span><span>Vite</span>
+          <p class="car-court">Blog avec recherche, catégories, likes, commentaires et partage.</p>
+          <div class="car-techs"><span>React</span><span>React Router</span><span>localStorage</span><span>Vite</span></div>
+          <div class="car-btns">
+            <a href="https://rebecca-blog-dev.netlify.app" target="_blank" class="btn-voir">Voir</a>
+<a href="https://github.com/bossaarebecca-alt/mon-blog" target="_blank" class="btn-code">Code</a>
           </div>
-          <div class="projet-btns">
-            <a href="https://rebecca-blog-dev.netlify.app" target="_blank" class="btn-voir">👁 Voir</a>
-            <a href="https://github.com/bossaarebecca-alt/mon-blog" target="_blank" class="btn-code">🐙 Code</a>
-          </div>
-        </div>
+        </article>
 
-        <div class="projet-card">
-          <div class="projet-preview" style="background: linear-gradient(135deg, #27AE60, #1a1a2e);">
-            <div style="color:white; text-align:center; padding:2rem;">
-              <div style="font-size:3rem">⚛️</div>
-              <div style="font-size:1.2rem; font-weight:bold; margin-top:0.5rem">App React</div>
-              <div style="font-size:0.85rem; opacity:0.8">Application multi-pages</div>
+        <article class="car-carte">
+          <div class="car-image" style="background: linear-gradient(135deg, #27AE60, #1a1a2e);">
+            <div class="car-repli">⚛️</div>
+            <img src="app-react.png" alt="Capture d'écran de Rebecca App, application React" loading="lazy" onerror="this.style.display='none'">
             </div>
-            <img src="app-react.png" alt="Capture d'écran de Rebecca App, application React" loading="lazy" style="position:absolute; inset:0;" onerror="this.style.display='none'">
-          </div>
-          <div class="projet-badge-type">WEB APP</div>
+          <span class="car-type">WEB APP</span>
           <h3>App React</h3>
-          <p>Application multi-pages avec page d'accueil, Todo List, météo (données d'exemple) et blagues récupérées via une API publique.</p>
-          <div class="projet-techs">
-            <span>React</span><span>React Router</span><span>Hooks</span><span>API Fetch</span>
+          <p class="car-court">Todo List, météo et blagues dans une application multi-pages.</p>
+          <div class="car-techs"><span>React</span><span>React Router</span><span>Hooks</span><span>API Fetch</span></div>
+          <div class="car-btns">
+            <a href="https://rebecca-app-react.netlify.app" target="_blank" class="btn-voir">Voir</a>
+<a href="https://github.com/bossaarebecca-alt/mon-app-react" target="_blank" class="btn-code">Code</a>
           </div>
-          <div class="projet-btns">
-            <a href="https://rebecca-app-react.netlify.app" target="_blank" class="btn-voir">👁 Voir</a>
-            <a href="https://github.com/bossaarebecca-alt/mon-app-react" target="_blank" class="btn-code">🐙 Code</a>
+        </article>
+
           </div>
         </div>
-
+        <button class="car-btn car-next" id="car-next" aria-label="Projet suivant">&#8250;</button>
       </div>
+      <p class="car-aide">Les projets tournent en rond : passe la souris dessus pour les arrêter, ou utilise les flèches.</p>
     </div>
   </section>
 
@@ -314,6 +297,6 @@
 
   <button class="scroll-top" onclick="window.scrollTo({top:0, behavior:'smooth'})">↑</button>
 
-  <script src="script.js?v=3"></script>
+  <script src="script.js?v=5"></script>
 </body>
 </html>
